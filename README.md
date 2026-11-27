@@ -2,7 +2,7 @@
 
 🇬🇧 English · 🇹🇷 [Türkçe](README.tr.md)
 
-**Croow — Alper Pektas tarafından geliştirilmiştir.** *(Developed by Alper Pektas.)*
+**Croow — Alper Pektas tarafından kurumlardan bağımsız olarak geliştirilmiştir.** *(Developed by Alper Pektas.)*
 
 Croow MultiReader is a desktop application (Windows · macOS · Linux) for **reading, cleaning and making sense of** old, faded, dirty, scanned documents: typewritten pages, correspondence, declassified archive pages, pages under forensic examination. It uses no ready-made OCR library: it **learns the letters from the document itself**, and you steer that learning.
 
